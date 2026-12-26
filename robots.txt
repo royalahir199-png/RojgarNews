@@ -1,5 +1,4 @@
-User-agent:*
-Allow:/
+User-agent: *
+Allow: /
 
-Sitemap:
-https://rojgarnews.online/sitemap.xml
+Sitemap: https://rojgarnews.online/sitemap.xml
